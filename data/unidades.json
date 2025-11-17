@@ -1,0 +1,572 @@
+[
+  {
+    "secao": "LOJAS",
+    "unidade": 1,
+    "peso": 427.63
+  },
+  {
+    "secao": "LOJAS",
+    "unidade": 2,
+    "peso": 430.79
+  },
+  {
+    "secao": "LOJAS",
+    "unidade": 3,
+    "peso": 421.03
+  },
+  {
+    "secao": "LOJAS",
+    "unidade": 4,
+    "peso": 492.43
+  },
+  {
+    "secao": "LOJAS",
+    "unidade": 5,
+    "peso": 363.76
+  },
+  {
+    "secao": "LOJAS",
+    "unidade": 6,
+    "peso": 366.3
+  },
+  {
+    "secao": "LOJAS",
+    "unidade": 7,
+    "peso": 705.33
+  },
+  {
+    "secao": "LOJAS",
+    "unidade": 8,
+    "peso": 556.83
+  },
+  {
+    "secao": "LOJAS",
+    "unidade": 9,
+    "peso": 556.83
+  },
+  {
+    "secao": "LOJAS",
+    "unidade": 10,
+    "peso": 704.88
+  },
+  {
+    "secao": "LOJAS",
+    "unidade": 11,
+    "peso": 366.7
+  },
+  {
+    "secao": "LOJAS",
+    "unidade": 12,
+    "peso": 364.7
+  },
+  {
+    "secao": "LOJAS",
+    "unidade": 13,
+    "peso": 493.37
+  },
+  {
+    "secao": "LOJAS",
+    "unidade": 14,
+    "peso": 422.32
+  },
+  {
+    "secao": "VAGAS",
+    "unidade": 23,
+    "peso": 51.98
+  },
+  {
+    "secao": "VAGAS",
+    "unidade": 24,
+    "peso": 51.98
+  },
+  {
+    "secao": "VAGAS",
+    "unidade": 25,
+    "peso": 49.9
+  },
+  {
+    "secao": "VAGAS",
+    "unidade": 26,
+    "peso": 49.9
+  },
+  {
+    "secao": "VAGAS",
+    "unidade": 27,
+    "peso": 49.9
+  },
+  {
+    "secao": "VAGAS",
+    "unidade": 28,
+    "peso": 49.9
+  },
+  {
+    "secao": "VAGAS",
+    "unidade": 29,
+    "peso": 49.9
+  },
+  {
+    "secao": "VAGAS",
+    "unidade": 30,
+    "peso": 49.9
+  },
+  {
+    "secao": "VAGAS",
+    "unidade": 31,
+    "peso": 51.98
+  },
+  {
+    "secao": "VAGAS",
+    "unidade": 32,
+    "peso": 51.98
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 101,
+    "peso": 723.67
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 102,
+    "peso": 730.15
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 103,
+    "peso": 730.15
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 104,
+    "peso": 732.35
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 105,
+    "peso": 470.16
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 106,
+    "peso": 568.6
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 107,
+    "peso": 723.28
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 108,
+    "peso": 524.59
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 109,
+    "peso": 574.52
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 110,
+    "peso": 560.07
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 111,
+    "peso": 560.07
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 112,
+    "peso": 558.7
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 113,
+    "peso": 514.95
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 114,
+    "peso": 563.7
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 115,
+    "peso": 691.52
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 116,
+    "peso": 524.59
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 117,
+    "peso": 723.28
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 118,
+    "peso": 568.6
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 119,
+    "peso": 470.16
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 120,
+    "peso": 732.35
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 121,
+    "peso": 730.15
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 122,
+    "peso": 730.15
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 123,
+    "peso": 723.67
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 124,
+    "peso": 692.15
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 125,
+    "peso": 564.41
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 126,
+    "peso": 516.11
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 127,
+    "peso": 558.7
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 128,
+    "peso": 560.07
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 129,
+    "peso": 559.41
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 130,
+    "peso": 562.0
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 201,
+    "peso": 727.95
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 202,
+    "peso": 730.15
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 203,
+    "peso": 725.93
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 204,
+    "peso": 732.35
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 205,
+    "peso": 470.16
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 206,
+    "peso": 568.6
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 207,
+    "peso": 723.28
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 208,
+    "peso": 524.59
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 209,
+    "peso": 526.16
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 210,
+    "peso": 511.2
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 211,
+    "peso": 511.2
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 212,
+    "peso": 509.78
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 213,
+    "peso": 470.82
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 214,
+    "peso": 515.49
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 215,
+    "peso": 643.16
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 216,
+    "peso": 524.59
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 217,
+    "peso": 723.28
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 218,
+    "peso": 568.6
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 219,
+    "peso": 470.16
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 220,
+    "peso": 732.35
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 221,
+    "peso": 735.93
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 222,
+    "peso": 730.15
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 223,
+    "peso": 727.95
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 224,
+    "peso": 643.16
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 225,
+    "peso": 515.49
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 226,
+    "peso": 474.95
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 227,
+    "peso": 509.78
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 228,
+    "peso": 511.2
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 229,
+    "peso": 511.2
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 230,
+    "peso": 526.16
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 301,
+    "peso": 727.95
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 302,
+    "peso": 730.15
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 303,
+    "peso": 730.15
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 304,
+    "peso": 728.01
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 305,
+    "peso": 470.16
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 306,
+    "peso": 568.6
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 307,
+    "peso": 723.28
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 308,
+    "peso": 524.59
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 309,
+    "peso": 526.16
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 310,
+    "peso": 511.2
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 311,
+    "peso": 511.2
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 312,
+    "peso": 509.78
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 313,
+    "peso": 470.82
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 314,
+    "peso": 515.49
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 315,
+    "peso": 643.16
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 316,
+    "peso": 524.59
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 317,
+    "peso": 723.28
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 318,
+    "peso": 568.6
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 319,
+    "peso": 470.16
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 320,
+    "peso": 732.35
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 321,
+    "peso": 730.15
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 322,
+    "peso": 730.15
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 323,
+    "peso": 727.95
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 324,
+    "peso": 643.16
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 325,
+    "peso": 515.49
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 326,
+    "peso": 470.82
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 327,
+    "peso": 509.78
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 328,
+    "peso": 511.2
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 329,
+    "peso": 511.2
+  },
+  {
+    "secao": "APARTAMENTOS",
+    "unidade": 330,
+    "peso": 526.04
+  }
+]
